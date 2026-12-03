@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>XAU Analyst Pro chart</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #131722; overflow: hidden;
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  #chart { position: absolute; inset: 0; }
+  #legend { position: absolute; top: 6px; left: 8px; z-index: 5; pointer-events: none;
+    color: #d1d4dc; font-size: 12px; line-height: 18px; white-space: nowrap; }
+  #legend .sym { font-weight: 600; font-size: 13px; margin-right: 8px; }
+  #legend .k { color: #787b86; margin-left: 6px; }
+  #legend .up { color: #26a69a; } #legend .dn { color: #ef5350; }
+  #banner { position: absolute; top: 28px; left: 8px; z-index: 5; pointer-events: none;
+    font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 3px; display: none; }
+  #banner.offline { display: inline-block; background: rgba(255,167,38,.18); color: #ffa726; }
+  #banner.synthetic { display: inline-block; background: rgba(239,83,80,.2); color: #ef5350; }
+  #toolhint { position: absolute; bottom: 34px; left: 50%; transform: translateX(-50%); z-index: 5;
+    background: rgba(41,98,255,.9); color: #fff; font-size: 12px; padding: 4px 10px; border-radius: 4px;
+    pointer-events: none; display: none; }
+  #empty { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #787b86; font-size: 14px; pointer-events: none; z-index: 4; text-align: center; padding: 20px; }
+</style>
+</head>
+<body>
+<div id="chart"></div>
+<div id="legend"></div>
+<div id="banner"></div>
+<div id="toolhint"></div>
+<div id="empty">Waiting for data…</div>
+<script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+<script src="vendor/lightweight-charts.standalone.production.js"></script>
+<script src="drawings.js"></script>
+<script src="chart.js"></script>
+</body>
+</html>
