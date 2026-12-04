@@ -17,7 +17,7 @@ Status: **Phase 1 (core application)**. See `docs/ARCHITECTURE.md` for the roadm
 - Offline mode reads CSV files (e.g. exported from MT5) and is clearly labelled OFFLINE.
 
 ## Run on Windows with MT5
-1. Install Python 3.11+ (python.org, tick "Add to PATH").
+1. Install Python 3.14 (python.org, tick "Add to PATH"). Python 3.15 is not supported yet by the MetaTrader5 package.
 2. Open MetaTrader 5 and log in to your broker. In Tools > Options > Charts set "Max bars in chart" high
    (e.g. 100000) so enough history is available.
 3. In this folder:
